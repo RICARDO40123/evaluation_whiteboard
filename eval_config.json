@@ -1,0 +1,13 @@
+[
+  {
+    "meeting_id": "高效工作技巧",
+    "asr_file": "D:/ywc/whiteboard_agent_0701/data/高效工作技巧_asr.txt",
+    "minutes_file": "D:/ywc/whiteboard_agent_0701/data/高效工作技巧.md",
+    "whiteboard_frames": [
+      "D:/ywc/whiteboard_agent_0701/data/关键帧.png"
+    ],
+    "language": "auto",
+    "n_samples": 3,
+    "sampling_temperature": 0.7
+  }
+]
